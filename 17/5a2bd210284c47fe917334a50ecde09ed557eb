@@ -1,0 +1,164 @@
+README.md
+  h_f7982c77384e4b 1-363
+bin/voltra-studio-mcp
+  h_f7982c77384e4b 1-5
+index/openapi-index.json
+  h_f7982c77384e4b 1
+package.json
+  h_f7982c77384e4b 1-46
+pnpm-lock.yaml
+  h_f7982c77384e4b 1-1816
+scripts/build-openapi-index.ts
+  h_f7982c77384e4b 1-193
+scripts/extra-operations.json
+  h_f7982c77384e4b 1-22
+scripts/studio-fallbacks.json
+  h_f7982c77384e4b 1-17
+src/client/http.ts
+  h_f7982c77384e4b 1-271
+src/client/lookups.ts
+  h_f7982c77384e4b 1-138
+src/config.ts
+  h_f7982c77384e4b 1-125
+src/geometry/polygon.ts
+  h_f7982c77384e4b 1-204
+src/geometry/solar.ts
+  h_f7982c77384e4b 1-177
+src/index.ts
+  h_f7982c77384e4b 1-14
+src/middleware/argument-aliases.ts
+  h_f7982c77384e4b 1-103
+src/middleware/bounded-output.ts
+  h_f7982c77384e4b 1-137
+src/middleware/name-resolver.ts
+  h_f7982c77384e4b 1-208
+src/middleware/presence.ts
+  h_f7982c77384e4b 1-307
+src/middleware/registry.ts
+  h_f7982c77384e4b 1-242
+src/sandbox/vm.ts
+  h_f7982c77384e4b 1-406
+src/search/index.ts
+  h_f7982c77384e4b 1-115
+src/server.ts
+  h_f7982c77384e4b 1-121
+src/studio/catalogue.ts
+  h_f7982c77384e4b 1-482
+src/studio/context.ts
+  h_f7982c77384e4b 1-94
+src/studio/controls.ts
+  h_f7982c77384e4b 1-104
+src/studio/deep-link.ts
+  h_f7982c77384e4b 1-165
+src/studio/entities.ts
+  h_f7982c77384e4b 1-1056
+src/studio/equipment-layout.ts
+  h_f7982c77384e4b 1-660
+src/studio/geometry-edits.ts
+  h_f7982c77384e4b 1-56
+src/studio/interior.ts
+  h_f7982c77384e4b 1-1700
+src/studio/protection.ts
+  h_f7982c77384e4b 1-103
+src/studio/simulation.ts
+  h_f7982c77384e4b 1-127
+src/studio/sites.ts
+  h_f7982c77384e4b 1-57
+src/studio/tags.ts
+  h_f7982c77384e4b 1-194
+src/studio/validation.ts
+  h_f7982c77384e4b 1-141
+src/tools/index.ts
+  h_f7982c77384e4b 1-14
+src/tools/studio_analyze.ts
+  h_f7982c77384e4b 1-192
+src/tools/studio_execute.ts
+  h_f7982c77384e4b 1-163
+src/tools/studio_export.ts
+  h_f7982c77384e4b 1-190
+src/tools/studio_inspect.ts
+  h_f7982c77384e4b 1-760
+src/tools/studio_mutate.ts
+  h_f7982c77384e4b 1-580
+src/tools/studio_search.ts
+  h_f7982c77384e4b 1-95
+src/transports/http-worker.ts
+  h_f7982c77384e4b 1-79
+src/transports/stdio.ts
+  h_f7982c77384e4b 1-131
+src/types.ts
+  h_f7982c77384e4b 1-68
+tests/argument-aliases.test.ts
+  h_f7982c77384e4b 1-67
+tests/bounded-output.test.ts
+  h_f7982c77384e4b 1-60
+tests/catalogue.test.ts
+  h_f7982c77384e4b 1-302
+tests/cli-and-index.test.ts
+  h_f7982c77384e4b 1-94
+tests/client-version.test.ts
+  h_f7982c77384e4b 1-73
+tests/config.test.ts
+  h_f7982c77384e4b 1-28
+tests/deep-link.test.ts
+  h_f7982c77384e4b 1-116
+tests/entities.test.ts
+  h_f7982c77384e4b 1-1293
+tests/export.test.ts
+  h_f7982c77384e4b 1-169
+tests/geometry.test.ts
+  h_f7982c77384e4b 1-153
+tests/helpers/mock-api.ts
+  h_f7982c77384e4b 1-222
+tests/helpers/server.ts
+  h_f7982c77384e4b 1-32
+tests/identity-probe.test.ts
+  h_f7982c77384e4b 1-178
+tests/inspect-analyze.test.ts
+  h_f7982c77384e4b 1-323
+tests/interior.test.ts
+  h_f7982c77384e4b 1-868
+tests/mcp-e2e.test.ts
+  h_f7982c77384e4b 1-129
+tests/multimodal.test.ts
+  h_f7982c77384e4b 1-126
+tests/mutate.test.ts
+  h_f7982c77384e4b 1-960
+tests/name-resolver.test.ts
+  h_f7982c77384e4b 1-119
+tests/presence.test.ts
+  h_f7982c77384e4b 1-433
+tests/protection-site.test.ts
+  h_f7982c77384e4b 1-180
+tests/registry.test.ts
+  h_f7982c77384e4b 1-176
+tests/sandbox.test.ts
+  h_f7982c77384e4b 1-330
+tests/schema-size.test.ts
+  h_f7982c77384e4b 1-40
+tests/search.test.ts
+  h_f7982c77384e4b 1-124
+tests/stdio-e2e.test.ts
+  h_f7982c77384e4b 1-104
+tests/tags.test.ts
+  h_f7982c77384e4b 1-290
+tests/validation-simulation.test.ts
+  h_f7982c77384e4b 1-188
+tsconfig.json
+  h_f7982c77384e4b 1-26
+tsconfig.tests.json
+  h_f7982c77384e4b 1-5
+vitest.config.ts
+  h_f7982c77384e4b 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "175a2bd210284c47fe917334a50ecde09ed557eb",
+  "prompts": {},
+  "humans": {
+    "h_f7982c77384e4b": {
+      "author": "shivam-sh <shivam@voltra.com>"
+    }
+  }
+}
