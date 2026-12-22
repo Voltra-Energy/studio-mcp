@@ -10,7 +10,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Voltra-Energy/studio-mcp.git"
+    "url": "git+https://github.com/Voltra-Energy/studio-mcp.git"
   },
   "homepage": "https://github.com/Voltra-Energy/studio-mcp#readme",
   "bugs": {
@@ -20,7 +20,7 @@
     "node": ">=24"
   },
   "bin": {
-    "voltra-studio-mcp": "./bin/voltra-studio-mcp"
+    "voltra-studio-mcp": "bin/voltra-studio-mcp"
   },
   "exports": {
     ".": "./dist/index.js",
