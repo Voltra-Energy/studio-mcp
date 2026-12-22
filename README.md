@@ -1,4 +1,4 @@
-# @voltra/studio-mcp
+# @voltra-energy/studio-mcp
 
 MCP server for Voltra Studio. Six orthogonal tools cover the Studio, Platform and
 DeviceAsset APIs. Use `studio_search` to find an operation and `studio_execute` to call it from trusted local code.
@@ -39,29 +39,22 @@ Design tools return `studio_url` links to what was inspected or changed.
    compares health, stored KPIs and controls estimates by ID or name. Check the run
    version, stale flags and unpriced tags before choosing improvements.
 
-## Install from GitHub Packages
+## Install
 
-Use Node.js **>=24** and pnpm (the repository pins 10.28.2). This is a restricted
-`@voltra` package. Configure the scope in your user `~/.npmrc` and provide a GitHub
-Packages token with read access through `GITHUB_PACKAGES_TOKEN`. Keep the token out of
-project files. Studio uses a separate `VOLTRA_API_KEY` at runtime.
+Use Node.js **>=24**. Studio uses a `VOLTRA_API_KEY` created in Studio under
+**Settings → Agents & MCP** (or Console under **Settings → API keys**) at runtime.
 
-```ini
-@voltra:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
-```
-
-After publication, pin the reviewed release in the plugin or MCP client. With
-`VOLTRA_API_KEY` set, verify the CLI and start a read-only stdio server with
+Pin a reviewed release in your plugin or MCP client. With `VOLTRA_API_KEY` set, verify
+the CLI and start a read-only stdio server with
 
 ```bash
-pnpm dlx @voltra/studio-mcp@0.2.0 --help
-pnpm dlx @voltra/studio-mcp@0.2.0 --read-only
+npx -y @voltra-energy/studio-mcp@0.2.0 --help
+npx -y @voltra-energy/studio-mcp@0.2.0 --read-only
 ```
 
-For a release, run `pnpm pack --dry-run` and verify the executable, compiled `dist/`
-and operation index. The prepack script builds TypeScript before packaging.
-Publication to GitHub Packages is a separate release step.
+For a release, run `npm pack --dry-run` and verify the executable, compiled `dist/`,
+`LICENSE`, and operation index. The prepack script builds TypeScript before packaging.
+Publication to npm (`@voltra-energy/studio-mcp`) is a separate release step.
 
 ## Run from source
 

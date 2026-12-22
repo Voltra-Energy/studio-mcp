@@ -41,7 +41,7 @@ it.each([
   const result = await testServer(api).server.callTool("studio_inspect", { view: "documents", document_id: "doc" });
   expect(result.isError).toBeFalsy();
   expect(result.content).toHaveLength(warn ? 2 : 1);
-  if (warn) expect(result.content[1]).toMatchObject({ text: expect.stringContaining("upgrade @voltra/studio-mcp") });
+  if (warn) expect(result.content[1]).toMatchObject({ text: expect.stringContaining("upgrade @voltra-energy/studio-mcp") });
 });
 
 it.each(["x-voltra-mcp-upgrade-required", "x-voltra-mcp-min-version"])("shows %s once across concurrent tool calls", async header => {
@@ -53,7 +53,7 @@ it.each(["x-voltra-mcp-upgrade-required", "x-voltra-mcp-min-version"])("shows %s
   const results = await Promise.all([inspect(), inspect()]);
   expect(results.every(r => !r.isError)).toBe(true);
   const notes = results.flatMap(r => r.content.slice(1));
-  expect(notes).toEqual([{ type: "text", text: expect.stringContaining("upgrade @voltra/studio-mcp") }]);
+  expect(notes).toEqual([{ type: "text", text: expect.stringContaining("upgrade @voltra-energy/studio-mcp") }]);
   if (value !== "true") expect(JSON.stringify(notes)).toContain(value);
   expect((await inspect()).content).toEqual([{ type: "text", text: expect.stringContaining("data") }]);
 });

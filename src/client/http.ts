@@ -25,7 +25,7 @@ function checkUpgrade(headers: Headers): void {
   const outdated = minimum && semver.lt(MCP_VERSION, minimum);
   if (!required && !outdated) return;
   const version = outdated ? ` to ${minimum} or later` : "";
-  call.warning = `Please upgrade @voltra/studio-mcp${version} (installed ${MCP_VERSION}) and restart your MCP client.`;
+  call.warning = `Please upgrade @voltra-energy/studio-mcp${version} (installed ${MCP_VERSION}) and restart your MCP client.`;
 }
 
 export type ServiceName = "studio" | "platform" | "assets";

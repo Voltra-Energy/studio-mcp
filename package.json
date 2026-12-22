@@ -1,13 +1,21 @@
 {
-  "name": "@voltra/studio-mcp",
+  "name": "@voltra-energy/studio-mcp",
   "version": "0.2.0",
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com",
-    "access": "restricted"
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
   },
   "description": "Hybrid MCP server for Voltra Studio: six orthogonal core tools (search, inspect, mutate, analyze, export, execute) over the Studio, Platform and DeviceAsset APIs",
   "type": "module",
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Voltra-Energy/studio-mcp.git"
+  },
+  "homepage": "https://github.com/Voltra-Energy/studio-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Voltra-Energy/studio-mcp/issues"
+  },
   "engines": {
     "node": ">=24"
   },
@@ -21,7 +29,8 @@
   "files": [
     "bin",
     "dist",
-    "index/openapi-index.json"
+    "index/openapi-index.json",
+    "LICENSE"
   ],
   "scripts": {
     "prepack": "pnpm run build",
